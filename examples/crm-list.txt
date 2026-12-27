@@ -1,0 +1,3 @@
+Company    Persona                 Subject                                       Status               Updated
+---------  ----------------------  --------------------------------------------  -------------------  ----------------
+Super.com  VP Customer Experience  Super+ support as you near a million members  First touch drafted  2026-12-17 18:50

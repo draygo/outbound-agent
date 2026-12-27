@@ -1,0 +1,34 @@
+{
+  "company": "Super.com",
+  "domain": "super.com",
+  "slug": "super-com",
+  "what_they_do": "Savings app and membership club (started as SnapTravel in 2016). Super+ costs $15 a month and includes hotel discounts, cashback, prescription discounts, cash advances and credit-building tools.",
+  "size_stage": "About 300 employees. $65M Series D led by TPG at a $1.2B valuation, July 2026.",
+  "trigger": "Series D announced July 2026 to put the Super+ app in front of more Americans. Super+ is nearing one million subscribers.",
+  "voice_ai_angle": "Membership growth adds support contacts. A past posting for an AI Support Experience Specialist describes AI agents on both chat and voice, so they may already run a voice agent. The ask has to be a comparison, not an introduction to voice AI.",
+  "facts": [
+    {
+      "fact": "Super.com raised a $65M Series D led by TPG at a $1.2B valuation. Its flagship Super+ membership is nearing one million subscribers.",
+      "source_url": "https://fintech.global/2026/07/08/super-com-hits-1-2bn-valuation-after-65m-series-d/",
+      "date": "2026-07-08",
+      "hook_text": "nearing one million"
+    },
+    {
+      "fact": "About 300 employees. Super+ is $15 a month. The company began as SnapTravel in 2016.",
+      "source_url": "https://fortune.com/2026/07/07/the-1-2-billion-startup-become-amazon-prime-for-savings/",
+      "date": "2026-07-07",
+      "hook_text": "300 employees"
+    },
+    {
+      "fact": "A Super.com posting for an AI Support Experience Specialist says the role shapes how the company supports customers through its AI agents, both chat and voice, and tracks CSAT, resolution rate and deflection. Posting date not shown on the page. The page says it was removed on 2026-01-05.",
+      "source_url": "https://builtin.com/job/ai-support-experience-specialist/7915903",
+      "date": "2026-01-05",
+      "hook_text": "AI Support Experience"
+    }
+  ],
+  "persona": {
+    "title": "VP Customer Experience",
+    "name": null,
+    "name_source_url": null
+  }
+}
